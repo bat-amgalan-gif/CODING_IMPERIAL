@@ -1,0 +1,27 @@
+:root {
+  --vp-c-brand-1: #2563eb;
+  --vp-c-brand-2: #1d4ed8;
+  --vp-c-brand-3: #1e40af;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #2563eb, #7c3aed);
+}
+.ka-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin: 12px 0 28px; }
+.ka-card { display: block; border: 1px solid var(--vp-c-divider); border-radius: 12px; padding: 16px; background: var(--vp-c-bg-soft); text-decoration: none !important; color: inherit !important; transition: border-color .2s, transform .2s; }
+.ka-card:hover { border-color: var(--vp-c-brand-1); transform: translateY(-2px); }
+.ka-card .ic { font-size: 26px; }
+.ka-card .t { font-weight: 600; margin: 6px 0 4px; line-height: 1.35; }
+.ka-card .m { font-size: 13px; color: var(--vp-c-text-2); }
+.ka-bar { height: 6px; border-radius: 3px; background: var(--vp-c-divider); overflow: hidden; margin-top: 10px; }
+.ka-bar > i { display: block; height: 100%; background: var(--vp-c-brand-1); transition: width .3s; }
+.ka-group { margin-top: 28px !important; }
+.ka-done { margin-top: 40px; padding: 16px; border: 1px dashed var(--vp-c-divider); border-radius: 12px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.ka-btn { border: 1px solid var(--vp-c-brand-1); color: var(--vp-c-brand-1); border-radius: 8px; padding: 6px 14px; font-weight: 600; font-size: 14px; }
+.ka-btn.on, .ka-btn:hover { background: var(--vp-c-brand-1); color: #fff; }
+.ka-run { margin: 16px 0; }
+.ka-run .bar { display: flex; gap: 8px; align-items: center; margin-top: -8px; }
+.ka-run pre.out { background: #0f172a; color: #e2e8f0; padding: 12px 14px; border-radius: 8px; margin-top: 8px; white-space: pre-wrap; font-size: 13px; max-height: 320px; overflow: auto; }
+.ka-run pre.out.err { color: #fca5a5; }
+.ka-quiz { border: 1px solid var(--vp-c-divider); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
+.ka-quiz label { display: block; padding: 6px 10px; border-radius: 8px; cursor: pointer; }
+.ka-quiz label.ok { background: rgba(34,197,94,.15); }
+.ka-quiz label.bad { background: rgba(239,68,68,.15); }
